@@ -1,0 +1,20 @@
+/* Trazos: KanjiVG, (c) Ulrich Apel, CC BY-SA 3.0, https://kanjivg.tagaini.net */
+.card{margin:0;padding:0;background:#ffd43b;color:#1c1a16;font:500 17px/1.4 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic","Noto Sans CJK JP",sans-serif;text-align:left}
+/* Tema claro. El ancho depende también de la altura, para que el recuadro quepa sin desplazarse. */
+.kt{--ink:#1c1a16;--paper:#ffffff;--line:#ecd9a0;--ghost:#dedbd3;--red:#d92b1a;--hint:#8fc3f2;box-sizing:border-box;max-width:min(592px,calc(74vh + 32px));margin:0 auto;padding:16px}
+/* Tema oscuro. AnkiDroid ha usado night_mode en vez de nightMode, así que se contemplan los dos. */
+.card.nightMode,.nightMode .card,.card.night_mode,.night_mode .card{background:#17342d;color:#f4f1e6}
+.nightMode .kt,.night_mode .kt{--ink:#f4f1e6;--paper:#0f2620;--line:#2c4f46;--ghost:#2b4a42;--red:#ff8a75;--hint:#4f93b8}
+.kt-cab{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;margin-bottom:10px}
+.kt-sig{font-size:28px;font-weight:900;line-height:1.1}
+.kt-lec{font-size:20px;font-weight:700}
+#kt-cuenta,.kt-pal{margin-left:auto;font-weight:700}
+.kt-pal{font-size:28px;line-height:1.1}
+#kt-hecho{font-size:24px;font-weight:700;text-align:center;margin-bottom:8px}
+#kt-hecho:empty{display:none}
+.kt canvas{display:block;background:var(--paper);-webkit-tap-highlight-color:transparent}
+/* touch-action: none evita que la página se mueva mientras se dibuja. */
+#kt-papel{width:100%;aspect-ratio:1;border-radius:14px;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#kt-pasos{margin-top:12px}
+.kt-fila{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.kt-fila canvas{width:64px;height:64px;border-radius:8px}

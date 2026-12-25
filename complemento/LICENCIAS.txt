@@ -1,0 +1,3 @@
+Trazos: KanjiVG, (c) Ulrich Apel, CC BY-SA 3.0. https://kanjivg.tagaini.net (compactados a otro formato)
+Significados y lecturas: JMdict y KANJIDIC2, (c) Electronic Dictionary Research and Development Group, CC BY-SA 4.0.
+https://www.edrdg.org/edrdg/licence.html (a partir de https://github.com/scriptin/jmdict-simplified, resumidos)
